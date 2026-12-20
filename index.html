@@ -3204,10 +3204,7 @@ function renderSettings() {
       <p class="hint">The backup file holds your menu, settings and every order. Keep one somewhere safe now and then.</p></div>
     <div class="card"><h3>Import earlier orders</h3>
       <div class="actions"><label class="btn primary" for="importFile" style="cursor:pointer">${ico('down')} Choose Excel file</label><input id="importFile" type="file" accept=".xlsx" data-ch="importFile" class="sr"></div>
-      <p class="hint">One row per item with the columns <b>order_id, date, time, item, qty, price, payment</b>. Importing the same file twice does not create duplicates.</p></div>
-    <div class="card"><h3>Delete all orders</h3>
-      <p class="hint" style="margin-top:0">Use this after testing, before the cafe starts using the POS for real. It cannot be undone. The menu and settings are kept.</p>
-      <button class="btn danger" data-act="wipeAsk">Delete all orders…</button></div>`;
+      <p class="hint">One row per item with the columns <b>order_id, date, time, item, qty, price, payment</b>. Importing the same file twice does not create duplicates.</p></div>`;
   renderSyncPanel();
 }
 function renderSyncPanel() {
